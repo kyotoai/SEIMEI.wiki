@@ -7,6 +7,12 @@
 3. The selected agent runs and get agent output
 4. Loop 2 & 3 until answer agent runs
 
+## Goals
+
+1. Realtime Knowledge Update through Dialog & Reasoning
+2. Dataset Auto-Creation through Dialog & Reasoning
+3. Write paper on SEIMEI
+
 ## Nov 26 Roadmap
 
 Kentaro
